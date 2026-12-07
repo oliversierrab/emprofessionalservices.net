@@ -422,6 +422,27 @@ nav {
     margin: 0.35rem;
 }
 
+.map-embed {
+    max-width: 900px;
+    margin: 2rem auto 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.map-embed iframe {
+    display: block;
+    width: 100%;
+    height: 450px;
+    border: 0;
+}
+
+@media (max-width: 768px) {
+    .map-embed iframe {
+        height: 320px;
+    }
+}
+
 .why-choose {
     margin-top: 2.5rem;
     text-align: center;
