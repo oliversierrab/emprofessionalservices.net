@@ -158,14 +158,13 @@ Serving Miami, Miami Gardens, Fort Lauderdale, Coral Springs, Pembroke Pines, Hi
 
 ### Hours
 
-Monday-Friday: 8 AM-5 PM  
-Saturday: 9 AM-1 PM  
-Sunday: Closed
+Sunday-Friday: 8 AM-5 PM
 
 ### Review Us / See Our Reviews
 
 - [Google Reviews](https://g.page/r/CWo0dnziPYTFEAE/review)
 - [Write a Yelp Review](https://www.yelp.com/writeareview/biz/LfNH_WBkEqYYVrPHxz9oEA?review_origin=review-feed-war-widget)
+- [View EM Professional Services on Google Maps](https://maps.google.com/?cid=14232568765357634666)
 
 ## Why Choose EM Professional Services?
 
