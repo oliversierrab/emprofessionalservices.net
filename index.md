@@ -158,9 +158,7 @@ Serving Miami, Miami Gardens, Fort Lauderdale, Coral Springs, Pembroke Pines, Hi
 
 ### Hours
 
-Monday-Friday: 8 AM-5 PM  
-Saturday: 9 AM-1 PM  
-Sunday: Closed
+Sunday-Friday: 8 AM-5 PM
 
 ### Review Us / See Our Reviews
 
